@@ -1,0 +1,9 @@
+PyMuPDF>=1.24
+python-docx>=1.1
+anthropic>=0.30
+openai>=1.50
+google-genai>=0.3
+pytesseract>=0.3
+Pillow>=10.0
+numpy>=1.26
+scikit-image>=0.22
